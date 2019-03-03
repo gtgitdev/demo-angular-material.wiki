@@ -1,0 +1,1 @@
+This is the final product for the Pluralsight course [Angular Material](https://app.pluralsight.com/library/courses/angular-material/table-of-contents)
